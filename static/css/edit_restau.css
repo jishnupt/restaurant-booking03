@@ -1,0 +1,25 @@
+.main8{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.section8{
+    border: 1px solid black;
+    padding: 20px;
+    width: 400px;
+    position: relative;
+    top: 50px;
+    border-radius: 10px;
+    background-color: rgba(127, 255, 212, 0.312);
+}
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+#b6{
+    width: 150px;
+    padding: 10px;
+    background-color: blueviolet;
+}

@@ -1,0 +1,46 @@
+.header{
+    width: 100%;
+    height: 70px;
+    display: flex;
+    gap: 250px;
+    background: linear-gradient(0.25turn, #3f87a6, #ebf8e1, #f69d3c);
+    align-items: center;
+    justify-content: center;
+}
+.footer{
+    background-image: url("/static/images/footer main.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    min-height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.sec{
+    min-height: 500px;
+    width: 100%;
+}
+button{
+    padding: 10px;
+    background-color: black;
+    color: rgb(250, 244, 244);
+    border-radius: 10px;
+    border: none;
+    position: relative;
+    bottom: 100px;
+}
+button:hover{
+    padding: 13px;
+    color: gray;
+    border-radius: 30%;
+    background-color: rgba(211, 211, 211, 0.379);
+}
+a{
+    text-decoration: none;
+}
+.header_left{
+    display: flex;
+    gap: 50px;
+}

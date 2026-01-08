@@ -1,0 +1,48 @@
+form{
+    border: 1px solid gray;
+    padding: 60px;
+    width: 400px;
+    justify-self: center;
+    align-self: center;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    border-radius: 10px;
+    background: linear-gradient(0.25turn, #1b323c, #182211, #251a0f);;
+    color: white;
+}
+.main1{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    background-image: url("/static/images/Frame64.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-bottom: 1px solid wheat;
+}
+.content{
+    display: flex;
+    flex-direction: column;
+    min-height: 600px;
+    align-self: center;
+    justify-self: center;
+    position: relative;
+    top: 60px;
+    
+}
+#b2{
+    width: 100px;
+    background-color: blueviolet;
+    display: flex;
+    align-self: center;
+    padding: 8px;
+    border-radius: 5px;
+    border: none;
+    color: rgba(255, 255, 255, 0.686);
+}
+
+
+
+
+

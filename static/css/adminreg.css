@@ -1,0 +1,24 @@
+.main4{
+   display: flex; 
+   flex-direction: column;
+   align-items: center;
+   justify-content: center;
+}
+.section4{
+    border: 1px solid gray;
+    padding: 20px;
+    width: 350px;
+    border-radius: 10px;
+    background-color: rgba(127, 255, 212, 0.358);
+}
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+#b3{
+    padding: 5px;
+    background-color: blueviolet;
+    width: 150px;
+}
+

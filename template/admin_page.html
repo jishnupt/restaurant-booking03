@@ -1,0 +1,45 @@
+{%extends 'base.html'%}
+{%block contents%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/static/css/admin.css">
+</head>
+<body>
+    <div class="main1">
+            <br> <br> <br> <br> <br> <br> <a href="{% url 'home' %}"><button>Back To Home</button></a>
+            <a href="{% url 'addrestau' %}"><button>Add restaurant</button></a>
+            <a href="{% url 'Add_menu' %}"><button>Add menu</button></a>
+           
+            
+        
+        <div class="sec1">
+            {% for i in rest %}
+            <div class="cont">
+
+<a href="{% url 'allbookings' i.id %}">
+<img src="/home/{{i.Rimage}}" alt="" width="350px" height="320px">
+<p>Restaurant : {{i.title}}</p>
+<p>Location : {{i.des}}</p>
+<p>Opening : {{i.times}}</p>
+</a> <br> <br> <br> <br> <br> <br>  <a href="{% url 'edit_restau' i.id %}"><button>Edit restaurant</button></a>
+
+            </div>
+            {% endfor %}
+
+        </div>
+        
+    </div>
+
+    
+</body>
+</html>
+{%endblock%}
+
+
+
+
+
