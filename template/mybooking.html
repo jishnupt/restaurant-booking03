@@ -1,0 +1,29 @@
+{%extends 'base.html'%}
+{%block contents%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/static/css/my_bookings.css">
+</head>
+<body>
+    <div class="main7">
+        <div class="section7">
+            {% for i in bookin %}
+            <h3>My Bookings</h3>
+            <p>Restuarent name : {{i.restaurant}}</p>
+            <p>Dining mode :{{i.available_dine_slote}}</p>
+            <p class="status {{ i.status|lower }}">
+            Booking status : {{i.status}}</p>
+            <p>Booking date : {{i.date}}</p>
+            <p>Booking time : {{i.available_time_slote}}</p>
+            {% endfor %}
+
+        </div>
+    </div>    
+</body>
+</html>
+{%endblock%}
+

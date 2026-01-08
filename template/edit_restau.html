@@ -1,0 +1,26 @@
+{%extends 'base.html'%}
+{%block contents%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/static/css/edit_restau.css">
+</head>
+<body>
+
+    <div class="main8">
+        <div class="section8">
+            <form method="post" enctype="multipart/form-data">
+    {% csrf_token %}
+    {{form}}
+    <input id="b6" type="submit">
+            </form>
+
+
+        </div>
+    </div>    
+</body>
+</html>
+{%endblock%}

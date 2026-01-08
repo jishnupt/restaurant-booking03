@@ -1,0 +1,34 @@
+{%extends 'base.html'%}
+{%block contents%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/static/css/logout.css">
+</head>
+<body>
+    <div class="logout_noti"></div>
+    <h4>Are you sure want to LOGOUT?</h4>
+<form method="post">
+    {% csrf_token %}
+    <input type="submit" value="Yes">    
+</form> <br> <br> <br> <br> <br> <br>
+<a href="{% url 'home' %}"><button>No</button></a>
+</div>
+    
+    
+</body>
+</html>
+{% endblock %}
+
+<style>
+    .logout_noti{
+        border: 1px solid gray;
+    }
+    form{
+        border: 1px solid gray;
+    }
+
+</style>

@@ -1,0 +1,25 @@
+{%extends 'base.html'%}
+{%block contents%} 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/static/css/booking.css">
+</head>
+<body>
+    <div class="main3">
+    <div class="booking_form">
+        <form method="post">
+    {% csrf_token %}
+    {{form}}
+    <input type="date" name="date" min="{{ today }}">
+    <input type="submit" value="Book">
+        </form>
+    </div>
+    </div>
+    
+</body>
+</html>
+{% endblock %}

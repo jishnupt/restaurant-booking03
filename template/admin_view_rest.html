@@ -1,0 +1,37 @@
+<!-- {%extends 'base.html'%}
+{%block contents%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/static/css/view_restau.css">
+</head>
+<body>
+    <div class="main_part">
+    <div class="left_side">
+        <img src="/home/{{rest.Rimage}}" alt="" width="500px" height="450px">
+    <h3>Restaurant : {{rest.title}}</h3>
+    <p>Location : {{rest.des}}</p>
+    <p>Opening : {{rest.times}}</p> <br> <br>  <br> <br> <br>
+    <a href="{% url '' %}"><button>View Bookins</button></a>
+    </div>
+    <div class="right_side">
+            {% for i in menu %}
+                <img src="/home/{{i.Mimage}}" alt="" width="150px" height="130px">
+                <p>item : {{i.item}}</p>
+                <p>description : {{i.desc}}</p>
+                <p>price : {{i.price}}</p>
+                <p>flavour : {{i.flavour}}</p>
+
+            {% endfor %}
+
+    </div>
+    
+
+    
+    </div>
+</body>
+</html>
+{% endblock %} -->
